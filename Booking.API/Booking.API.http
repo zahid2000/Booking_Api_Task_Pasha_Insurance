@@ -1,0 +1,5 @@
+@Booking.API_HostAddress = http://localhost:5001
+
+###
+GET https://localhost:5001/api/availablehomes?startDate=2025-07-15&endDate=2025-07-16
+Accept: application/json

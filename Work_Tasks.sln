@@ -1,0 +1,30 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Booking.API", "Booking.API\Booking.API.csproj", "{FFC36E65-175A-7423-595B-7E332ACE084A}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Booking.Api.Tests", "Booking.Api.Tests\Booking.Api.Tests.csproj", "{1515267B-4C6F-5B49-5FE3-B524FB6CC23E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FFC36E65-175A-7423-595B-7E332ACE084A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FFC36E65-175A-7423-595B-7E332ACE084A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FFC36E65-175A-7423-595B-7E332ACE084A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FFC36E65-175A-7423-595B-7E332ACE084A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1515267B-4C6F-5B49-5FE3-B524FB6CC23E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1515267B-4C6F-5B49-5FE3-B524FB6CC23E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1515267B-4C6F-5B49-5FE3-B524FB6CC23E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1515267B-4C6F-5B49-5FE3-B524FB6CC23E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5D8D00B9-9F2C-4629-ACE4-D5911570B753}
+	EndGlobalSection
+EndGlobal

@@ -1,0 +1,379 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\data\\inmemorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:data\\inmemorydata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{492EDDF5-697E-47E3-8E86-59395F789826}|..\\Booking.Api.Tests\\Booking.Api.Tests.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api.tests\\homescontrollertest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\booking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:booking.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\middlewares\\loggingmiddlewares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:middlewares\\loggingmiddlewares.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\validators\\getavailablehomesrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:validators\\getavailablehomesrequestvalidator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\services\\homeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:services\\homeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\services\\interfaces\\ihomeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:services\\interfaces\\ihomeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\dtos\\home\\homedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:dtos\\home\\homedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\dtos\\home\\getavailablehomesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:dtos\\home\\getavailablehomesrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\dtos\\home\\availablehomeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:dtos\\home\\availablehomeresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\controllers\\homescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:controllers\\homescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\booking.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:booking.api.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\dtos\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:dtos\\errorresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|c:\\users\\zahid.ma\\source\\zahid\\work_tasks\\booking.api\\entities\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{1A3037F6-12ED-4658-866A-3C6E15E6BE91}|Booking.API.csproj|solutionrelative:entities\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 22,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:133:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:136:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{13b12e3e-c1b4-4539-9371-4fe9a0d523fc}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:137:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:138:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:135:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:134:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:139:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:143:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:142:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:131:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:132:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{fbcae063-e2c0-4ab1-a516-996ea3dafb72}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-09-21T17:09:55.174Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomesControllerTest.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.Api.Tests\\HomesControllerTest.cs",
+              "RelativeDocumentMoniker": "..\\Booking.Api.Tests\\HomesControllerTest.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.Api.Tests\\HomesControllerTest.cs",
+              "RelativeToolTip": "..\\Booking.Api.Tests\\HomesControllerTest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T17:06:20.017Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "LoggingMiddlewares.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Middlewares\\LoggingMiddlewares.cs",
+              "RelativeDocumentMoniker": "Middlewares\\LoggingMiddlewares.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Middlewares\\LoggingMiddlewares.cs",
+              "RelativeToolTip": "Middlewares\\LoggingMiddlewares.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAYwA8AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:50:37.166Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "GetAvailableHomesRequestValidator.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Validators\\GetAvailableHomesRequestValidator.cs",
+              "RelativeDocumentMoniker": "Validators\\GetAvailableHomesRequestValidator.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Validators\\GetAvailableHomesRequestValidator.cs",
+              "RelativeToolTip": "Validators\\GetAvailableHomesRequestValidator.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAAA5wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:46:29.671Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "GetAvailableHomesRequest.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\GetAvailableHomesRequest.cs",
+              "RelativeDocumentMoniker": "Dtos\\Home\\GetAvailableHomesRequest.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\GetAvailableHomesRequest.cs",
+              "RelativeToolTip": "Dtos\\Home\\GetAvailableHomesRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T16:41:12.99Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "HomesController.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Controllers\\HomesController.cs",
+              "RelativeDocumentMoniker": "Controllers\\HomesController.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Controllers\\HomesController.cs",
+              "RelativeToolTip": "Controllers\\HomesController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAYwCMAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:42:33.762Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Booking.API.http",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Booking.API.http",
+              "RelativeDocumentMoniker": "Booking.API.http",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Booking.API.http",
+              "RelativeToolTip": "Booking.API.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-21T15:41:53.475Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAGMAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:40:03.582Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "HomeService.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Services\\HomeService.cs",
+              "RelativeDocumentMoniker": "Services\\HomeService.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Services\\HomeService.cs",
+              "RelativeToolTip": "Services\\HomeService.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwCkAAABMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:29:58.443Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ErrorResponse.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\ErrorResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\ErrorResponse.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\ErrorResponse.cs",
+              "RelativeToolTip": "Dtos\\ErrorResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:28:19.879Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Booking.API",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Booking.API.csproj",
+              "RelativeDocumentMoniker": "Booking.API.csproj",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Booking.API.csproj",
+              "RelativeToolTip": "Booking.API.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-09-21T15:22:56.962Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IHomeService.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Services\\Interfaces\\IHomeService.cs",
+              "RelativeDocumentMoniker": "Services\\Interfaces\\IHomeService.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Services\\Interfaces\\IHomeService.cs",
+              "RelativeToolTip": "Services\\Interfaces\\IHomeService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:23:12.394Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InMemoryData.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Data\\InMemoryData.cs",
+              "RelativeDocumentMoniker": "Data\\InMemoryData.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Data\\InMemoryData.cs",
+              "RelativeToolTip": "Data\\InMemoryData.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:18:07.866Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "HomeDto.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\HomeDto.cs",
+              "RelativeDocumentMoniker": "Dtos\\Home\\HomeDto.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\HomeDto.cs",
+              "RelativeToolTip": "Dtos\\Home\\HomeDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:15:05.59Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AvailableHomeResponse.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\AvailableHomeResponse.cs",
+              "RelativeDocumentMoniker": "Dtos\\Home\\AvailableHomeResponse.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Dtos\\Home\\AvailableHomeResponse.cs",
+              "RelativeToolTip": "Dtos\\Home\\AvailableHomeResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:12:10.228Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Home.cs",
+              "DocumentMoniker": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Entities\\Home.cs",
+              "RelativeDocumentMoniker": "Entities\\Home.cs",
+              "ToolTip": "C:\\Users\\zahid.ma\\source\\Zahid\\Work_Tasks\\Booking.API\\Entities\\Home.cs",
+              "RelativeToolTip": "Entities\\Home.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-21T15:10:07.095Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
